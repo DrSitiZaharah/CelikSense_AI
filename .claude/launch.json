@@ -7,6 +7,12 @@
       "runtimeArgs": ["serve", "starter-code", "--no-clipboard"],
       "port": 5500,
       "autoPort": true
+    },
+    {
+      "name": "AI-LIBTRACK",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "http.server", "8090", "--directory", "ai-libtrack"],
+      "port": 8090
     }
   ]
 }
